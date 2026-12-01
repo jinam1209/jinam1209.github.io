@@ -172,7 +172,7 @@ document.querySelector(".js-filter-major").addEventListener("change", (e) => {
 
 // ===== 스크롤 시 부드럽게 등장 =====
 const targets = document.querySelectorAll(
-  ".section__head, .info li, .values li, .skill-card, .archive__card, .project, .timeline > li"
+  ".section__head, .info li, .values li, .skill-card, .project, .timeline > li"
 );
 targets.forEach((el) => el.classList.add("reveal"));
 
