@@ -8,7 +8,7 @@
 
 ## 소개
 
-프로젝트, 기술 스택, 트러블슈팅 경험과 경력을 한 페이지에 정리했습니다.
+프로젝트, 기술 스택과 경력을 한 페이지에 정리했습니다.
 백엔드 개발자답게 히어로 영역의 **API 콘솔**에서 `/me`, `/skills`, `/projects` 엔드포인트를 눌러 JSON 응답으로 저를 소개합니다.
 
 ## 구성
@@ -19,7 +19,6 @@
 | About me | 일하는 방식과 가치관 |
 | Skills | Language · Backend · Database · DevOps |
 | Projects | 선착순 쿠폰 발급 시스템, 중고거래 REST API, CI/CD 파이프라인 등 |
-| Troubleshooting | 문제 해결 과정 기록 |
 | Career | 경력 및 학력 |
 | Contact | 연락처 및 이메일 복사 |
 

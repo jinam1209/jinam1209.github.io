@@ -356,35 +356,6 @@ button { font: inherit; }
 }
 .btn-sm:hover { border-color: var(--accent); color: var(--accent); }
 
-/* ===== TROUBLESHOOTING ===== */
-.cases { display: flex; flex-direction: column; gap: 14px; }
-.case {
-  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-  overflow: hidden;
-}
-.case summary {
-  display: flex; align-items: center; gap: 14px;
-  padding: 20px 24px; cursor: pointer; list-style: none;
-}
-.case summary::-webkit-details-marker { display: none; }
-.case__tag {
-  flex: none; font-size: 12px; font-weight: 700;
-  padding: 3px 10px; border-radius: 999px;
-  background: var(--accent-soft); color: var(--accent);
-}
-.case__title { flex: 1; font-weight: 700; font-size: 17px; }
-.case__icon { flex: none; font-family: var(--mono); font-size: 20px; color: var(--text-sub); transition: transform 0.2s; }
-.case[open] .case__icon { transform: rotate(45deg); }
-.case__body {
-  display: grid; grid-template-columns: 110px 1fr;
-  margin: 0 24px 22px; border-top: 1px solid var(--line);
-}
-.case__body dt, .case__body dd { padding: 12px 0; border-bottom: 1px dashed var(--line); }
-.case__body dt { font-weight: 700; font-size: 14px; }
-.case__body dd { color: var(--text-sub); }
-.case__body dt:last-of-type, .case__body dd:last-of-type { border-bottom: none; }
-.case__body dt:nth-last-of-type(1) { color: #e0794a; }
-
 /* ===== CAREER ===== */
 .career { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
 .career__title { font-family: var(--mono); font-size: 14px; color: var(--text-sub); font-weight: 500; margin-bottom: 20px; }
@@ -456,12 +427,6 @@ button { font: inherit; }
   .info, .archive, .projects { grid-template-columns: 1fr; }
   .project { padding: 24px; }
   .skills { grid-template-columns: 1fr; }
-  .case summary { flex-wrap: wrap; padding: 18px; }
-  .case__title { flex-basis: 100%; order: 3; font-size: 16px; }
-  .case__icon { margin-left: auto; }
-  .case__body { grid-template-columns: 1fr; margin: 0 18px 18px; }
-  .case__body dt { padding-bottom: 0; border-bottom: none; }
-  .case__body dd { padding-top: 2px; }
   .contact { padding: 80px 0; }
 
   .nav__toggle { display: block; }

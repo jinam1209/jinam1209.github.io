@@ -18,13 +18,12 @@
   <!-- ===== 상단 내비게이션 ===== -->
   <header class="nav">
     <div class="container nav__inner">
-      <a href="#top" class="nav__logo">hong<span>.dev</span></a>
+      <a href="#top" class="nav__logo">jinam<span>.dev</span></a>
       <button class="nav__toggle" aria-label="메뉴 열기" aria-expanded="false">Menu</button>
       <nav class="nav__menu">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#troubleshooting">Troubleshooting</a>
         <a href="#career">Career</a>
         <a href="#contact">Contact</a>
         <button class="theme-toggle" aria-label="다크 모드 전환">Dark</button>
@@ -57,7 +56,7 @@
         <div class="console" aria-label="API 콘솔 데모">
           <div class="console__bar">
             <span class="console__dots"><i></i><i></i><i></i></span>
-            <span class="console__host">api.hong.dev</span>
+            <span class="console__host">api.jinam.dev</span>
           </div>
           <div class="console__tabs" role="tablist">
             <button class="console__tab is-active" data-endpoint="/me" role="tab">GET /me</button>
@@ -163,7 +162,7 @@
             <svg viewBox="0 0 24 24" class="archive__icon archive__icon--line"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
             <div>
               <h3>Tech Blog <span>↗</span></h3>
-              <p>트러블슈팅 과정과 공부한 내용을 기록해요.</p>
+              <p>공부한 내용과 개발 과정을 기록해요.</p>
             </div>
           </a>
         </div>
@@ -202,7 +201,6 @@
             <p class="project__stack">Java, Spring Boot, Redis, MySQL, Docker, nGrinder</p>
             <div class="project__btns">
               <a class="btn-sm" href="https://github.com/your-github-id/coupon#readme" target="_blank" rel="noopener">📖 README</a>
-              <a class="btn-sm" href="#troubleshooting">🔧 트러블슈팅</a>
             </div>
           </article>
 
@@ -220,7 +218,6 @@
             <p class="project__stack">Java, Spring Boot, JPA, QueryDSL, MySQL, AWS</p>
             <div class="project__btns">
               <a class="btn-sm" href="https://github.com/your-github-id/market#readme" target="_blank" rel="noopener">📖 README</a>
-              <a class="btn-sm" href="#troubleshooting">🔧 트러블슈팅</a>
             </div>
           </article>
 
@@ -258,54 +255,11 @@
       </div>
     </section>
 
-<!-- ===== 04 TROUBLESHOOTING ===== -->
-    <section class="section" id="troubleshooting">
-      <div class="container">
-        <header class="section__head">
-          <span class="section__num">04</span>
-          <h2>Troubleshooting</h2>
-          <p>문제를 어떻게 풀었는지</p>
-        </header>
-
-        <div class="cases">
-          <details class="case" open>
-            <summary>
-              <span class="case__tag">쿠폰 시스템</span>
-              <span class="case__title">동시 요청 시 쿠폰이 수량보다 많이 발급되는 문제</span>
-              <span class="case__icon" aria-hidden="true">+</span>
-            </summary>
-            <dl class="case__body">
-              <dt>문제</dt><dd>재고 100개 쿠폰에 동시 요청 1,000건을 보내자 112개가 발급됐다.</dd>
-              <dt>원인</dt><dd>"재고 조회 → 차감"이 원자적이지 않아 여러 요청이 같은 재고를 동시에 읽었다.</dd>
-              <dt>선택과 이유</dt><dd>DB 비관적 락은 처리량이 크게 떨어져서, Redis 분산 락(Redisson)과 원자적 DECR을 조합했다.</dd>
-              <dt>결과</dt><dd>동일 테스트에서 초과 발급 0건, TPS는 비관적 락 대비 3배.</dd>
-              <dt>남은 한계</dt><dd>Redis 장애 시 발급이 멈춘다. 장애 대응(Sentinel) 구성은 아직 적용하지 못했다.</dd>
-            </dl>
-          </details>
-
-          <details class="case">
-            <summary>
-              <span class="case__tag">중고거래 API</span>
-              <span class="case__title">상품 검색 API 응답이 1초 이상 걸리는 문제</span>
-              <span class="case__icon" aria-hidden="true">+</span>
-            </summary>
-            <dl class="case__body">
-              <dt>문제</dt><dd>상품 10만 건 기준으로 검색 응답 시간이 평균 1.2초였다.</dd>
-              <dt>원인</dt><dd>실행 계획을 확인해 보니 카테고리·생성일 조건에서 풀 테이블 스캔이 일어났고, 연관 엔티티 조회로 N+1 쿼리도 발생했다.</dd>
-              <dt>선택과 이유</dt><dd>조회 패턴에 맞춘 복합 인덱스를 추가하고, fetch join 대신 DTO 직접 조회로 필요한 컬럼만 가져왔다.</dd>
-              <dt>결과</dt><dd>평균 응답 시간 1.2s → 80ms, 쿼리 수 21개 → 2개.</dd>
-              <dt>남은 한계</dt><dd>키워드 부분 일치 검색은 여전히 LIKE에 의존한다. 검색 엔진 도입을 검토 중이다.</dd>
-            </dl>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 05 CAREER ===== -->
+    <!-- ===== 04 CAREER ===== -->
     <section class="section" id="career">
       <div class="container">
         <header class="section__head">
-          <span class="section__num">05</span>
+          <span class="section__num">04</span>
           <h2>Career</h2>
           <p>경력과 학력</p>
         </header>
