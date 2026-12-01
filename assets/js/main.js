@@ -1,11 +1,11 @@
 // =====================================================
 //  내 정보 (이메일, API 콘솔 응답 내용은 여기서 수정)
 // =====================================================
-const EMAIL = "your-email@example.com";
+const EMAIL = "skqkajz032@gmail.com";
 
 const API = {
   "/me": {
-    name: "홍길동",
+    name: "이지남",
     role: "Backend Developer",
     location: "Seoul, KR",
     yearsOfExperience: 1,
