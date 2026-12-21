@@ -308,16 +308,19 @@ button { font: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .project h3 { font-size: 18px; font-weight: 700; line-height: 1.5; margin-bottom: 10px; }
-.project__points { list-style: disc; padding-left: 20px; font-size: 15px; }
+.project__points { list-style: disc; padding-left: 20px; font-size: 15px; margin-bottom: 20px; }
 .project__points li { margin-bottom: 3px; }
 .project__points li::marker { color: var(--text-sub); }
+/* 링크·기술 스택 줄은 카드 맨 아래로 붙어요 */
 .project__link {
-  margin: 20px 0 14px; padding-left: 12px;
+  margin: auto 0 14px; padding-left: 12px;
   border-left: 3px solid var(--accent);
   font-size: 14px; color: var(--accent); overflow-wrap: anywhere;
 }
 .project__link:hover { text-decoration: underline; }
+.project__link + .project__stack { margin-top: 0; }
 .project__stack {
+  margin-top: auto;
   padding: 8px 14px; border-radius: 8px;
   background: var(--stack-bg); border: 1px solid var(--stack-line);
   font-size: 14px;
