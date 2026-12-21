@@ -7,21 +7,20 @@ const API = {
   "/me": {
     name: "이지남",
     role: "Backend Developer",
-    location: "Seoul, KR",
-    yearsOfExperience: 1,
+    experience: "3년 3개월",
     openToWork: true,
-    motto: "Make it work, make it right, make it fast.",
   },
   "/skills": {
-    language: ["Java", "Kotlin", "SQL"],
-    backend: ["Spring Boot", "JPA", "QueryDSL"],
-    database: ["MySQL", "Redis"],
-    devops: ["AWS", "Docker", "GitHub Actions"],
+    language: ["Java", "SQL", "JavaScript", "PHP"],
+    backend: ["Spring", "전자정부프레임워크", "MyBatis"],
+    frontend: ["JSP", "jQuery"],
+    dbInfra: ["MySQL", "Oracle", "AWS", "Linux"],
   },
   "/projects": [
-    { id: 1, name: "선착순 쿠폰 발급 시스템", result: "초과 발급 0건, TPS 3x" },
-    { id: 2, name: "중고거래 플랫폼 API", result: "검색 1.2s → 80ms" },
-    { id: 3, name: "CI/CD 파이프라인", result: "배포 20분 → 3분" },
+    { id: 1, name: "기업 홈페이지 신규 구축", role: "1인 전담 · 설계부터 개발까지" },
+    { id: 2, name: "헬스장 관리 서비스", role: "관리자 웹 · 앱 REST API" },
+    { id: 3, name: "성격유형검사 웹서비스", role: "사용자·관리자 시스템" },
+    { id: 4, name: "생산관리시스템(MES)", role: "주문·입출고·재고 모듈" },
   ],
 };
 
@@ -172,7 +171,7 @@ document.querySelector(".js-filter-major").addEventListener("change", (e) => {
 
 // ===== 스크롤 시 부드럽게 등장 =====
 const targets = document.querySelectorAll(
-  ".section__head, .info li, .values li, .skill-card, .project, .timeline > li"
+  ".section__head, .info li, .skill-card, .project, .timeline > li"
 );
 targets.forEach((el) => el.classList.add("reveal"));
 

@@ -1,7 +1,5 @@
 # 이지남 | Backend Developer Portfolio
 
-백엔드 개발자 이지남의 포트폴리오 사이트입니다.
-
 🔗 **https://jinam1209.github.io**
 
 <!-- 아래 내용은 임시로 숨김 (주석을 지우면 다시 보여요)
