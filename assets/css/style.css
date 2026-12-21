@@ -389,7 +389,7 @@ button { font: inherit; }
 @media (max-width: 960px) {
   .hero__inner { grid-template-columns: 1fr; gap: 40px; }
   .about { grid-template-columns: 1fr; gap: 32px; }
-  .about__photo { max-width: 280px; }
+  .about__photo { width: 100%; max-width: 280px; justify-self: center; }
   .skills { grid-template-columns: repeat(2, 1fr); }
   .nav__menu { gap: 16px; }
 }
